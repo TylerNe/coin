@@ -1,0 +1,42 @@
+{
+  "wallet": {
+    "private_key": "",
+    "address": "GtDp5jVHCBBqzp6CWB1qxdikXBaMdPiNUrPuz1ajaWGi"
+  },
+  "axiom": {
+    "username": "tomvo360@gmail.com",
+    "password": "",
+    "auth_token": ""
+  },
+  "rpc": {
+    "url": "https://api.mainnet-beta.solana.com",
+    "ws_url": "wss://api.mainnet-beta.solana.com"
+  },
+  "trading": {
+    "max_slippage": 0.05,
+    "max_buy_amount_sol": 0.1,
+    "take_profit_percent": 50.0,
+    "stop_loss_percent": 20.0
+  },
+  "filter": {
+    "min_liquidity": 0.5,
+    "min_trades_5m": 10,
+    "min_holders": 50,
+    "max_ticker_length": 8,
+    "blacklist": ["SCAM", "RUG", "TEST"],
+    "whitelist": []
+  },
+  "notifications": {
+    "telegram": {
+      "bot_token": "your_telegram_bot_token",
+      "chat_id": "your_telegram_chat_id"
+    },
+    "discord": {
+      "webhook_url": "https://discord.com/api/webhooks/1416362946552139937/JLEmfXbvwRekc_iBDWA00Qsc1IwVRPFGOm6fABasasy3e8EbBRdujnoKAe7ptXRTpihd"
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "axiom_bot.log"
+  }
+}
